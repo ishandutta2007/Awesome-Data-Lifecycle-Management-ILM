@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Data Lifecycle Management (ILM) and enterprise data protection market is estimated at **$18B–$25B+ annually**, driven by exponential cloud data growth, AI/lakehouse adoption, and strict regulatory retention mandates (GDPR, HIPAA, SOC 2). The sector is **moderately fragmented**: hyperscale data platforms (Databricks, Snowflake) dominate analytical lakehouse tiering, while specialized cyber-resilience and backup vendors (Veeam, Rubrik, Cohesity, Druva) and observability/governance platforms (Elastic, Cribl, BigID) compete across distinct workload niches.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Data Lifecycle Management (ILM)](https://elastic.co)**  
-
-  Automated index lifecycle engine in Elastic Cloud and Elastic Stack managing hot, warm, cold, and frozen data tiers, rollovers, shrink operations, and retention deletion.
-
-
-
-- **[Snowflake](https://snowflake.com)**  
-
-  Cloud data platform featuring automated Time Travel retention windows, Fail-safe recovery tiers, zero-copy cloning, and storage lifecycle policies.
-
-
-
-- **[Databricks](https://databricks.com)**  
-
-  Data intelligence platform offering Unity Catalog governance, automated Delta table vacuuming, predictive optimization, and tiered lakehouse storage management.
-
-
-
-- **[Rubrik](https://rubrik.com)**  
-
-  Zero-trust data security platform automating SLA-driven backup policies, immutable archival tiering to cloud object storage, and compliance retention.
-
-
-
-- **[Cohesity](https://cohesity.com)**  
-
-  Enterprise data management platform providing policy-based lifecycle tiering, automated snapshot expiration, and WORM-compliant archival across hybrid clouds.
-
-
-
-- **[Druva](https://druva.com)**  
-
-  100% SaaS cloud data protection and management platform automating long-term retention, cold-tier archival, and legal hold lifecycles for enterprise workloads.
-
-
-
-- **[Own Company (Salesforce)](https://owndata.com)**  
-
-  SaaS data protection and archiving platform automating retention policies, sandbox seeding, and compliance purging for CRM and enterprise cloud apps.
-
-
-
-- **[Veeam Data Cloud](https://veeam.com)**  
-
-  Cloud backup and storage lifecycle management service orchestrating automated tiering from operational snapshots to immutable object storage archives.
-
-
-
-- **[Cribl Lake](https://cribl.io)**  
-
-  Observability data lake automating telemetry retention policies, hot-to-cold tiering, and scheduled data replay on low-cost object storage.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-driven data intelligence platform automating data discovery, retention policy enforcement, data minimization, and defensible deletion across cloud and on-prem stores.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks](https://databricks.com)** | Data intelligence platform offering Unity Catalog governance, automated Delta table vacuuming, predictive optimization, and tiered lakehouse storage management. | `$0.07/DBU` (Jobs Light Compute) | Community Edition (free, shared AWS cluster) or 14-day Enterprise trial | `$236B valuation ($8B+ ARR)` |
+| **[Snowflake](https://snowflake.com)** | Cloud data platform featuring automated Time Travel retention windows, Fail-safe recovery tiers, zero-copy cloning, and storage lifecycle policies. | `$2.00/credit` (Standard Edition) + `$23–$40/TB/mo` storage | 30-day free trial with `$400` in credits | `~$100B market cap ($4.7B+ product rev)` |
+| **[Veeam Data Cloud](https://veeam.com)** | Cloud backup and storage lifecycle management service orchestrating automated tiering from operational snapshots to immutable object storage archives. | `$3–$7/user/mo` (M365) or `$14/TB/mo` (Vault) | 14-day SaaS trial; 30-day Data Platform trial; Community Edition (up to 10 workloads) | `$15B valuation ($1.7B+ ARR)` |
+| **[Elastic Data Lifecycle Management (ILM)](https://elastic.co)** | Automated index lifecycle engine in Elastic Cloud and Elastic Stack managing hot, warm, cold, and frozen data tiers, rollovers, shrink operations, and retention deletion. | `$99/mo` (Standard Hosted tier) | 14-day free trial (8 GB RAM, 240 GB storage, 1 deployment) | `~$10B+ market cap ($1.3B+ ARR)` |
+| **[Cohesity](https://cohesity.com)** | Enterprise data management platform providing policy-based lifecycle tiering, automated snapshot expiration, and WORM-compliant archival across hybrid clouds. | `$29,100/yr` for 10 BETB (AWS Marketplace DPaaS) | 30-day sales-assisted cloud trial (no perpetual free tier) | `$5.7B–$8B valuation` |
+| **[Rubrik](https://rubrik.com)** | Zero-trust data security platform automating SLA-driven backup policies, immutable archival tiering to cloud object storage, and compliance retention. | Custom enterprise quote (Business / Enterprise editions) | Scoped SaaS trials (M365: max 500 users / 10 TB; Google Workspace: 10 users / 500 GB) | `$5.6B+ market cap ($1.66B+ ARR)` |
+| **[Cribl Lake](https://cribl.io)** | Observability data lake automating telemetry retention policies, hot-to-cold tiering, and scheduled data replay on low-cost object storage. | `$0.02–$0.05/GB/mo` (BYOS / Cribl-managed) | Free tier up to `1 TB/day` ingestion, 1 worker group, 50 GB lake capacity | `$3.5B valuation ($300M+ ARR)` |
+| **[Druva](https://druva.com)** | 100% SaaS cloud data protection and management platform automating long-term retention, cold-tier archival, and legal hold lifecycles for enterprise workloads. | Consumption-based per TB-month (Business / Enterprise / Elite) | Guided free trial available via sales/portal | `$2.0B valuation ($200M+ ARR)` |
+| **[Own Company (Salesforce)](https://owndata.com)** | SaaS data protection and archiving platform automating retention policies, sandbox seeding, and compliance purging for CRM and enterprise cloud apps. | `~$5,000–$6,000+/yr` est. entry (custom quote) | Guided sandbox PoC / trial via Salesforce AppExchange | `$1.9B acquisition ($135M–$300M est. ARR)` |
+| **[BigID](https://bigid.com)** | AI-driven data intelligence platform automating data discovery, retention policy enforcement, data minimization, and defensible deletion across cloud and on-prem stores. | `~$25,000/yr` est. entry (Express / Business / Enterprise) | Guided PoC / AWS Marketplace trial (no self-serve free tier) | `$1.0B valuation ($108M est. ARR)` |
 
 
 
