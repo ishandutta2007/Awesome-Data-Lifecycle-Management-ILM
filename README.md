@@ -56,67 +56,67 @@ The global Data Lifecycle Management (ILM) and enterprise data protection market
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[MinIO (Object Lifecycle Management)](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[MinIO (Object Lifecycle Management)](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance open-source S3-compatible object store supporting automated bucket lifecycle rules for tiering, transitioning, and expiring objects.
 
-- **[ClickHouse (TTL & Tiered Storage)](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse (TTL & Tiered Storage)](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   High-performance open-source columnar OLAP database supporting column- and table-level Time-To-Live (TTL) expressions to automatically move, aggregate, or delete aging data.
 
-- **[SeaweedFS](https://github.com/seaweedfs/seaweedfs)** [![GitHub stars](https://img.shields.io/github/stars/seaweedfs/seaweedfs?style=social&color=white)](https://github.com/seaweedfs/seaweedfs/stargazers)  
+- **[SeaweedFS](https://github.com/seaweedfs/seaweedfs)** [![GitHub_Stars](https://img.shields.io/github/stars/seaweedfs/seaweedfs?style=social&color=white)](https://github.com/seaweedfs/seaweedfs/stargazers)  
   Fast open-source distributed file and object store with built-in TTL expiration, tiered cloud storage migration, and automated volume compaction.
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Cloud-native open-source log aggregation system featuring table manager and compactor retention policies to automatically expire logs in object storage.
 
-- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
+- **[TimescaleDB](https://github.com/timescale/timescaledb)** [![GitHub_Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social&color=white)](https://github.com/timescale/timescaledb/stargazers)  
   Open-source time-series extension for PostgreSQL featuring automated chunk compression, data retention drop policies, and tiered object storage movement.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   Fast, cost-effective open-source time-series database supporting configurable retention periods, downsampling, and automated storage compaction.
 
-- **[Ceph (RGW Lifecycle Management)](https://github.com/ceph/ceph)** [![GitHub stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers)  
+- **[Ceph (RGW Lifecycle Management)](https://github.com/ceph/ceph)** [![GitHub_Stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers)  
   Open-source unified distributed storage system supporting S3-compatible bucket lifecycle policies for automated tier transitions and object expiration.
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source metadata, data lineage, and governance platform enabling teams to track dataset ownership, PII classification, and lifecycle status.
 
-- **[Kopia](https://github.com/kopia/kopia)** [![GitHub stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
+- **[Kopia](https://github.com/kopia/kopia)** [![GitHub_Stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
   Fast, encrypted open-source backup and snapshot management tool supporting customizable GFS (Grandfather-Father-Son) retention policies and automated pruning.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Extensible open-source metadata platform supporting automated data governance, deprecation workflows, PII tagging, and lifecycle compliance tracking.
 
-- **[Velero](https://github.com/vmware-tanzu/velero)** [![GitHub stars](https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white)](https://github.com/vmware-tanzu/velero/stargazers)  
+- **[Velero](https://github.com/vmware-tanzu/velero)** [![GitHub_Stars](https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white)](https://github.com/vmware-tanzu/velero/stargazers)  
   Open-source Kubernetes backup and migration tool enabling scheduled cluster snapshots with automated TTL expiration and object storage lifecycle integration.
 
-- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
   Open-source lakehouse table format featuring built-in snapshot expiration, orphan file cleanup, partition evolution, and compaction procedures for data lifecycle control.
 
-- **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
+- **[Delta Lake](https://github.com/delta-io/delta)** [![GitHub_Stars](https://img.shields.io/github/stars/delta-io/delta?style=social&color=white)](https://github.com/delta-io/delta/stargazers)  
   Open-source storage layer offering ACID transactions, configurable log retention intervals, time travel, and `VACUUM` lifecycle commands to purge stale data files.
 
-- **[Apache Hudi](https://github.com/apache/hudi)** [![GitHub stars](https://img.shields.io/github/stars/apache/hudi?style=social&color=white)](https://github.com/apache/hudi/stargazers)  
+- **[Apache Hudi](https://github.com/apache/hudi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hudi?style=social&color=white)](https://github.com/apache/hudi/stargazers)  
   Open-source data lakehouse platform providing automated file sizing, asynchronous compaction, clustering, and timeline cleaning for streaming and batch datasets.
 
-- **[pg_partman](https://github.com/pgpartman/pg_partman)** [![GitHub stars](https://img.shields.io/github/stars/pgpartman/pg_partman?style=social&color=white)](https://github.com/pgpartman/pg_partman/stargazers)  
+- **[pg_partman](https://github.com/pgpartman/pg_partman)** [![GitHub_Stars](https://img.shields.io/github/stars/pgpartman/pg_partman?style=social&color=white)](https://github.com/pgpartman/pg_partman/stargazers)  
   Open-source PostgreSQL partition management extension that automates time- and serial-based partition creation, retention detachment, and archival cleanup.
 
-- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
   Open-source data governance framework providing centralized security, tag-based retention policies, and audit tracking across Hadoop, Hive, Iceberg, and Kafka.
 
-- **[Fides](https://github.com/ethyca/fides)** [![GitHub stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
+- **[Fides](https://github.com/ethyca/fides)** [![GitHub_Stars](https://img.shields.io/github/stars/ethyca/fides?style=social&color=white)](https://github.com/ethyca/fides/stargazers)  
   Open-source privacy engineering platform automating data mapping, DSAR fulfillment, consent enforcement, and automated retention erasure across databases.
 
-- **[OpenSearch Index State Management (ISM)](https://github.com/opensearch-project/index-management)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/index-management?style=social&color=white)](https://github.com/opensearch-project/index-management/stargazers)  
+- **[OpenSearch Index State Management (ISM)](https://github.com/opensearch-project/index-management)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/index-management?style=social&color=white)](https://github.com/opensearch-project/index-management/stargazers)  
   Open-source policy engine for OpenSearch that automates index rollovers, replica adjustments, force merges, cold snapshots, and retention-based deletions.
 
 ### 🧩 Additional Strong Open-Source Options
 
-- **[Rclone](https://github.com/rclone/rclone)** [![GitHub stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers) — Automated, policy-driven cold-storage synchronization and archival transfers across 70+ cloud storage backends.
-- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers) — Workflow orchestrator for scheduled data archival, compaction, anonymization, and retention purge DAGs.
-- **[Presidio (Microsoft)](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers) — Open-source PII detection and anonymization before moving datasets into long-term cold archives.
+- **[Rclone](https://github.com/rclone/rclone)** [![GitHub_Stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers) — Automated, policy-driven cold-storage synchronization and archival transfers across 70+ cloud storage backends.
+- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers) — Workflow orchestrator for scheduled data archival, compaction, anonymization, and retention purge DAGs.
+- **[Presidio (Microsoft)](https://github.com/microsoft/presidio)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers) — Open-source PII detection and anonymization before moving datasets into long-term cold archives.
 - Many community **S3 bucket lifecycle Terraform modules** and **Iceberg/Delta maintenance Spark jobs** for automated lakehouse hygiene.
 
 **Frameworks for building custom systems**: Combine **Apache Iceberg** or **Delta Lake** on **MinIO** with **OpenSearch ISM** (log tiering), **OpenMetadata + Fides** (governance & PII erasure), and **Apache Airflow** for automated end-to-end data lifecycle management.
