@@ -56,7 +56,7 @@ The global Data Lifecycle Management (ILM) and enterprise data protection market
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub Stars_Count.*
+*Sorted descending by GitHub_Stars_Count.*
 
 - **[MinIO (Object Lifecycle Management)](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance open-source S3-compatible object store supporting automated bucket lifecycle rules for tiering, transitioning, and expiring objects.
